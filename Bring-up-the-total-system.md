@@ -103,7 +103,7 @@ Add the trusted ca using the key tool.
 
 You will be prompted for keystore password and confirmation to add the certificate into truststore.
 
-## Steps for deleting a trusted CA from a certificate trust store :
+Steps for deleting a trusted CA from a certificate trust store :
 
 `keytool -delete -alias <alias_name> -keystore conf/trustStore.jks`
 
